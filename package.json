@@ -1,0 +1,9 @@
+{
+  "name": "hub4u-poster-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy" },
+  "dependencies": { "imagescript": "^4.5.1" },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
